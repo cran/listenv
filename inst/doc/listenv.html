@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<meta name="generator" content="litedown 0.7">
+<meta name="generator" content="litedown 0.9">
 <title></title>
 <style type="text/css">
 body {
@@ -107,11 +107,9 @@ section.footnotes {
   body:not(.pagesjs) pre:has(.line-numbers):not(:hover) { white-space: pre; }
 }
 </style>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.14.14/css/prism-xcode.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.14.21/css/prism-xcode.min.css">
 <meta name="keywords" content="R, package, vignette, listenv">
 <meta name="author" content="Henrik Bengtsson">
-<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js" defer></script>
 </head>
 <body>
 <div class="frontmatter">
@@ -276,7 +274,7 @@ A ‘listenv’ vector with 4 elements (‘a’, ‘a’, ‘c’, ‘d’).
 &gt; x
 A ‘listenv’ vector with 0 elements (unnamed).
 </code></pre>
-<p>This can later can be populated using named assignments,</p>
+<p>This can later be populated using named assignments,</p>
 <pre><code class="language-r">&gt; x$a &lt;- 1
 &gt; x
 A ‘listenv’ vector with 1 element (‘a’).
@@ -507,7 +505,7 @@ A ‘listenv’ matrix with 2 elements (unnamed) arranged in 2x1 rows (‘a’, 
 &gt; y$a
 [1] 0
 </code></pre>
-<p>we find that <code>x</code> was affected by the assignment.  This is because <em>environments are mutable</em> in R.  Since list environments inherits from environments, this also goes for them, e.g.</p>
+<p>we find that <code>x</code> was affected by the assignment.  This is because <em>environments are mutable</em> in R.  Since list environments inherit from environments, this also goes for them, e.g.</p>
 <pre><code class="language-r">&gt; x &lt;- listenv(a = 1)
 &gt; y &lt;- setA(x)
 &gt; x$a
@@ -535,5 +533,7 @@ A ‘listenv’ matrix with 6 elements (unnamed) arranged in 3x2 unnamed rows an
 <hr />
 <p>Copyright Henrik Bengtsson, 2015-2018</p>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js" defer></script>
 </body>
 </html>
