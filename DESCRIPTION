@@ -1,5 +1,5 @@
 Package: listenv
-Version: 1.0.0
+Version: 1.1.0
 Depends: R (>= 3.1.2)
 Suggests: R.utils, R.rsp, markdown
 VignetteBuilder: R.rsp
@@ -15,11 +15,11 @@ URL: https://listenv.futureverse.org,
 BugReports: https://github.com/futureverse/listenv/issues
 Encoding: UTF-8
 Language: en-US
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-06-21 17:27:51 UTC; hb
+Packaged: 2026-10-04 18:54:21 UTC; hb
 Author: Henrik Bengtsson [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0002-7579-5165>)
 Maintainer: Henrik Bengtsson <henrikb@braju.com>
 Repository: CRAN
-Date/Publication: 2026-06-22 05:20:02 UTC
+Date/Publication: 2026-10-04 19:50:02 UTC
